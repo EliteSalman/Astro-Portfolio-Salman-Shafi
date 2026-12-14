@@ -125,8 +125,8 @@ importers:
         specifier: ^1.41.0
         version: 1.41.0(react@19.2.8)
       nodemailer:
-        specifier: ^10.0.0
-        version: 10.0.0
+        specifier: ^10.1.4
+        version: 10.1.4
       react:
         specifier: ^19.2.8
         version: 19.2.8
@@ -2471,8 +2471,8 @@ packages:
   node-mock-http@1.0.5:
     resolution: {integrity: sha512-KQyt/wLjG3TAc7DOUhpqWzgd4ERxR80JOlTK5VE5R1S12IaPVN5qkj4klBce9HPG1Njuup4Sb5bljaT34lIyjw==}
 
-  nodemailer@10.0.0:
-    resolution: {integrity: sha512-wdv+hXBg0iIPIOf108FaZyTxqjQpCvQeAJt9pHHTooPy/y3vQtI9eiImM9AIVKR3e/0FeMA1oueNfBjFJcaK+Q==}
+  nodemailer@10.1.4:
+    resolution: {integrity: sha512-EsMnOR2oRv4LGnWvHgcVYkkQ4O2j8KO4WTw6l+PHR4sOXo8SAgIraxtEnGDmotjbhv0hDsu3IuDIFZm8iXwO4A==}
     engines: {node: '>=20.0.0'}
 
   normalize-path@3.0.0:
@@ -5142,7 +5142,7 @@ snapshots:
 
   node-mock-http@1.0.5: {}
 
-  nodemailer@10.0.0: {}
+  nodemailer@10.1.4: {}
 
   normalize-path@3.0.0: {}
 
